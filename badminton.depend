@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1720606090 source:c:\users\hyy12138\desktop\badminton\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<time.h>
+	<string.h>
+
